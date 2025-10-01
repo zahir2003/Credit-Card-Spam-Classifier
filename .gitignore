@@ -1,2 +1,7 @@
 .ipynb_checkpoint
 *.ipynb_checkpoints
+# Ignore dataset and other large files
+creditcard.csv
+*.h5
+*.pkl
+*.csv
